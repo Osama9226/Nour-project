@@ -25,6 +25,15 @@ h2{font-size:21px;margin:6px 0 16px;color:var(--accent)}
 .book .order{margin-top:auto;padding-top:10px}
 .book .order a{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;padding:9px;border-radius:9px;font-size:14px;font-weight:600}
 .book .order a:hover{background:var(--accent2)}
+.book .price{font-weight:700;color:var(--accent);font-size:15px;margin-top:4px}
+.book .order a.buy{background:#1f7a4d;margin-bottom:6px}
+.book .order a.buy:hover{background:#27965f}
+.cezma-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-top:14px}
+.cezma-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.cezma-card h3{margin:0 0 4px;font-size:15px;line-height:1.5}
+.cezma-card .author{color:var(--muted);font-size:13px}
+.cezma-card .price{font-weight:700;color:var(--accent);margin:6px 0 10px}
+.cezma-card a{display:block;text-align:center;background:#1f7a4d;color:#fff;text-decoration:none;padding:8px;border-radius:9px;font-size:14px;font-weight:600}
 footer{border-top:1px solid var(--line);padding:22px 16px 34px;text-align:center;color:var(--muted);font-size:14px;line-height:1.9}
 footer a{color:var(--accent)}
 </style>
@@ -35,6 +44,7 @@ footer a{color:var(--accent)}
 <p>كتب وروايات للبيع — شارع سعد زغلول، بجوار مسجد أسماء جعفر، مركز ومدينة الصف</p>
 <p>اسألنا عن السعر والتوفّر، واطلب واتساب أو اتصال: 01118503160</p>
 <a class="wa" href="https://wa.me/201118503160">اطلب على واتساب</a>
+<a class="wa" style="background:#f7ecd9;color:#3d2c1c" href="https://cezma.com/store/Noorbookstore">متجرنا على سيزما</a>
 </header>
 <main>
 <h2>كتبنا</h2>
@@ -58,9 +68,9 @@ footer a{color:var(--accent)}
 
 <div class="book"><img src="images/khuta.jpg" alt="على خطى الرسول"><div class="info"><h3>على خطى الرسول</h3><div class="author">أدهم شرقاوي</div><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%B9%D9%84%D9%89%20%D8%AE%D8%B7%D9%89%20%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%84">اسأل عن السعر والتوفّر</a></div></div></div>
 
-<div class="book"><img src="images/nabi.jpg" alt="مع النبي"><div class="info"><h3>مع النبي ﷺ</h3><div class="author">أدهم شرقاوي</div><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%85%D8%B9%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A">اسأل عن السعر والتوفّر</a></div></div></div>
+<div class="book"><img src="images/nabi.jpg" alt="مع النبي"><div class="info"><h3>مع النبي ﷺ</h3><div class="author">أدهم شرقاوي</div><div class="price">٧٥ جنيه</div><div class="order"><a class="buy" href="https://cezma.com/products/store/623420/مع-النبي-ﷺ---أدهم-شرقاوي">اشتري من سيزما</a><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%85%D8%B9%20%D8%A7%D9%84%D9%86%D8%A8%D9%8A">اسأل عن السعر والتوفّر</a></div></div></div>
 
-<div class="book"><img src="images/shamail.jpg" alt="الشمائل المحمدية"><div class="info"><h3>الشمائل المحمدية</h3><div class="author">الإمام الترمذي</div><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D8%AF%D9%8A%D8%A9">اسأل عن السعر والتوفّر</a></div></div></div>
+<div class="book"><img src="images/shamail.jpg" alt="الشمائل المحمدية"><div class="info"><h3>الشمائل المحمدية</h3><div class="author">الإمام الترمذي</div><div class="price">١٢٥ جنيه</div><div class="order"><a class="buy" href="https://cezma.com/products/store/538820/الشمائل-المحمدية">اشتري من سيزما</a><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D8%AF%D9%8A%D8%A9">اسأل عن السعر والتوفّر</a></div></div></div>
 
 <div class="book"><img src="images/aqsa.jpg" alt="خذني إلى المسجد الأقصى"><div class="info"><h3>خذني إلى المسجد الأقصى</h3><div class="author">أيمن العتوم</div><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AE%D8%B0%D9%86%D9%8A%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89">اسأل عن السعر والتوفّر</a></div></div></div>
 
@@ -70,15 +80,32 @@ footer a{color:var(--accent)}
 
 <div class="book"><img src="images/ghabaa.jpg" alt="الغباء العاطفي"><div class="info"><h3>الغباء العاطفي</h3><div class="author">دين برنيت</div><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%BA%D8%A8%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%81%D9%8A">اسأل عن السعر والتوفّر</a></div></div></div>
 
-<div class="book"><img src="images/liannahu.jpg" alt="لأنه محمد"><div class="info"><h3>لأنه محمد</h3><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%84%D8%A3%D9%86%D9%87%20%D9%85%D8%AD%D9%85%D8%AF">اسأل عن السعر والتوفّر</a></div></div></div>
+<div class="book"><img src="images/liannahu.jpg" alt="لأنه محمد"><div class="info"><h3>لأنه محمد</h3><div class="price">٧٠ جنيه</div><div class="order"><a class="buy" href="https://cezma.com/products/store/539761/كتاب-لأنة-محمد-صلي-الله-عليه-وسلم">اشتري من سيزما</a><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%84%D8%A3%D9%86%D9%87%20%D9%85%D8%AD%D9%85%D8%AF">اسأل عن السعر والتوفّر</a></div></div></div>
 
 <div class="book"><img src="images/khowf.jpg" alt="خوف"><div class="info"><h3>خوف</h3><div class="author">أسامة مسلم</div><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D8%AE%D9%88%D9%81">اسأل عن السعر والتوفّر</a></div></div></div>
 
 <div class="book"><img src="images/fistak.jpg" alt="نظرية الفستق"><div class="info"><h3>نظرية الفستق</h3><div class="author">فهد عامر الأحمدي</div><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%86%D8%B8%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%81%D8%B3%D8%AA%D9%82">اسأل عن السعر والتوفّر</a></div></div></div>
 
-<div class="book"><img src="images/faris.jpg" alt="فارس الأندلس"><div class="info"><h3>فارس الأندلس</h3><div class="author">د. محمود ماهر</div><div class="order"><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D9%81%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3">اسأل عن السعر والتوفّر</a></div></div></div>
+<div class="book"><img src="images/faris.jpg" alt="فارس الأندلس"><div class="info"><h3>فارس الأندلس</h3><div class="author">د. محمود ماهر</div><div class="price">٨٠ جنيه</div><div class="order"><a class="buy" href="https://cezma.com/products/store/625979/فارس-الأندلس---د.-محمود-ماهر">اشتري من سيزما</a><a href="https://wa.me/201118503160?text=%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%20%D9%81%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3">اسأل عن السعر والتوفّر</a></div></div></div>
 
 </div>
+
+<h2 style="margin-top:34px">كتب أخرى في متجرنا على سيزما</h2>
+<div class="cezma-grid">
+<div class="cezma-card"><h3>الداء والدواء</h3><div class="price">١٤٠ جنيه</div><a href="https://cezma.com/products/store/378232/كتاب-الداء-والدواء">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>مصحف القرآن تدبر وعمل</h3><div class="price">٦٠٠ جنيه</div><a href="https://cezma.com/products/Noorbookstore/378247/مصحف_--_20القرآن_--_20تدبر_--_20وعمل">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>لن ينتهي البؤس</h3><div class="author">محمد طارق</div><div class="price">٦٥ جنيه</div><a href="https://cezma.com/products/store/626788/لن-ينتهي-البؤس---محمد-طارق">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>نبي أرض الشمال</h3><div class="author">أسامة عبد الرؤوف الشاذلي</div><div class="price">٨٠ جنيه</div><a href="https://cezma.com/products/store/625981/نبي-أرض-الشمال---أسامة-عبد-الرؤوف-الشاذلي">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>ولنا في الحلال لقاء</h3><div class="author">أحمد عطا</div><div class="price">٧٠ جنيه</div><a href="https://cezma.com/products/store/622291/ولنا-في-الحلال-لقاء---أحمد-عطا">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>سماء بلا ضياء</h3><div class="author">خولة حمدي</div><div class="price">١١٥ جنيه</div><a href="https://cezma.com/products/store/379079/سماء-بلا-ضياء">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>في دايرة الرحلة</h3><div class="author">د. محمد طه</div><div class="price">٧٥ جنيه</div><a href="https://cezma.com/products/store/378250/في-دايرة-الرحلة">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>تمسك بأطفالك</h3><div class="author">جوردون نيوفيلد وجابور ماتيه</div><div class="price">٩٥ جنيه</div><a href="https://cezma.com/products/store/622255/تمسك-بأطفالك">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>المخ الإيجابي</h3><div class="author">دانيال جيه سيجل وتينا باين برايسون</div><div class="price">٧٥ جنيه</div><a href="https://cezma.com/products/store/622247/المخ-الإيجابي">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>قصور القدرة على الانتباه</h3><div class="author">توم هارتمان</div><div class="price">٦٥ جنيه</div><a href="https://cezma.com/products/store/622248/قصور-القدرة-على-الانتباه">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>رجال حول الرسول</h3><div class="price">١٨٠ جنيه</div><a href="https://cezma.com/products/store/417208/كتاب-رجال-حول-الرسول">اشتري من سيزما</a></div>
+<div class="cezma-card"><h3>آرسس — الجزء الأول</h3><div class="author">أحمد آل حمدان</div><div class="price">٧٢ جنيه</div><a href="https://cezma.com/products/store/430730/آرسس-الجزء-الاول">اشتري من سيزما</a></div>
+</div>
+<p style="margin-top:16px;color:var(--muted);font-size:14px">كل كتب المتجر: <a href="https://cezma.com/store/Noorbookstore" style="color:var(--accent)">cezma.com/store/Noorbookstore</a> — الأسعار كما هي معروضة على سيزما، والتوصيل لكل المحافظات.</p>
 </main>
 <footer>
 مكتبة نور — شارع سعد زغلول، بجوار مسجد أسماء جعفر، مركز ومدينة الصف<br>

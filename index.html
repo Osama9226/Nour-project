@@ -43,7 +43,7 @@ footer a{color:var(--accent)}
 <h1>مكتبة نور</h1>
 <p>كتب وروايات للبيع — شارع سعد زغلول، بجوار مسجد أسماء جعفر، مركز ومدينة الصف</p>
 <p>اسألنا عن السعر والتوفّر، واطلب واتساب أو اتصال: 01118503160</p>
-<a class="wa" href="https://wa.me/201118503160">اطلب على واتساب</a>
+<a class="wa" href="https://wa.me/201118503160">اطلب على واتساب</a> <a class="wa" href="#request-book" style="background:#fff;color:var(--accent);border:1px solid var(--accent)">اطلب كتابك</a>
 <a class="wa" style="background:#f7ecd9;color:#3d2c1c" href="https://cezma.com/store/Noorbookstore">متجرنا على سيزما</a>
 </header>
 <main>
@@ -211,6 +211,23 @@ footer a{color:var(--accent)}
 <div class="cezma-card"><h3>الخروج عن النص من جديد</h3><div class="price">٧٥ جنيه</div><a href="https://cezma.com/products/Noorbookstore/539783/الخروج-عن-النص-من-جديد">اشتري من سيزما</a></div>
 </div>
 <p style="margin-top:16px;color:var(--muted);font-size:14px">الأسعار كما هي معروضة على سيزما، والتوصيل لكل المحافظات. كل كتب المتجر: <a href="https://cezma.com/store/Noorbookstore" style="color:var(--accent)">cezma.com/store/Noorbookstore</a></p>
+
+<section id="request-book" style="margin-top:36px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px">
+<h2 style="margin:0 0 8px">اطلب كتابك</h2>
+<p style="margin:0 0 14px;color:var(--muted);font-size:14px;line-height:1.8">بتدور على كتاب ومش لاقيه في القائمة؟ اكتب اسمه هنا وابعت طلبك واتساب على طول — هنرد عليك بسعره وتوفره، ولو مش موجود عندنا هنساعدك نوفره.</p>
+<label style="display:block;font-size:14px;margin-bottom:6px">اسم الكتاب</label>
+<input id="req-title" type="text" placeholder="مثال: البداية والنهاية لابن كثير" style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);font-size:15px;margin-bottom:12px">
+<label style="display:block;font-size:14px;margin-bottom:6px">اسمك (اختياري)</label>
+<input id="req-name" type="text" placeholder="اسمك" style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);font-size:15px;margin-bottom:12px">
+<label style="display:block;font-size:14px;margin-bottom:6px">ملحوظة (الطبعة أو المؤلف أو أي تفاصيل)</label>
+<input id="req-note" type="text" placeholder="اختياري" style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);font-size:15px;margin-bottom:16px">
+<a id="req-send" class="wa" href="https://wa.me/201118503160" target="_blank" rel="noopener" style="display:inline-block">ابعت الطلب واتساب</a>
+</section>
+<script>
+const rt=document.getElementById('req-title'),rn=document.getElementById('req-name'),rno=document.getElementById('req-note'),rs=document.getElementById('req-send');
+function updReq(){let t='طلب كتاب من موقع مكتبة نور: '+(rt.value.trim()||'');if(rn.value.trim())t+=' — الاسم: '+rn.value.trim();if(rno.value.trim())t+=' — ملحوظة: '+rno.value.trim();rs.href='https://wa.me/201118503160?text='+encodeURIComponent(t);}
+[rt,rn,rno].forEach(e=>e.addEventListener('input',updReq));updReq();
+</script>
 <script>
 const q=document.getElementById('search');
 q.addEventListener('input',()=>{const v=q.value.trim();document.querySelectorAll('#cezma-grid .cezma-card, .grid .book').forEach(c=>{c.style.display=c.textContent.includes(v)?'':'none'})});
